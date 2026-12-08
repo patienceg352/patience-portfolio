@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Messages</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='messages.css') }}">
+</head>
+<body>
+
+    <!-- ADMIN NAVIGATION -->
+    <div class="admin-nav">
+
+        <a href="{{ url_for('home') }}" class="home-link">
+            Home
+        </a>
+
+        <form method="POST" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <button type="submit" class="logout-button">
+                Logout
+            </button>
+        </form>
+
+    </div>
+
+    <!-- PAGE HEADING -->
+    <h1>Messages Saved in My Database</h1>
+
+    <!-- MESSAGES TABLE -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Subject</th>
+                    <th>Message</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for record in records %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ record[1] }}</td>
+                    <td>{{ record[2] }}</td>
+                    <td>{{ record[3] }}</td>
+                    <td>{{ record[4] }}</td>
+
+                    <td>
+                        <a href="{{ url_for('update', id=record[0]) }}">Edit</a>
+
+                        <form method="POST"
+                              action="{{ url_for('delete', id=record[0]) }}"
+                              onsubmit="return confirm('Are you sure you want to delete this message?');">
+
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+                            <button type="submit">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Patience Gift. All rights reserved.</p>
+        <p>Built with passion and a little bit of code.</p>
+    </footer>
+
+</body>
+</html>

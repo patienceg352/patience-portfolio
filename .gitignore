@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Flask environment secrets
+.env
+
+# Local database and private messages
+portfolio.db
+
+# Virtual environment
+venv/
+.venv/

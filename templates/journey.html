@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Patience Gift's academic and technology career journey.">
+<title>My Journey | Patience Gift</title>
+<link rel="icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/png">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="header">
+<nav class="navbar">
+    <a href="{{ url_for('home') }}" class="logo">
+        <img src="{{ url_for('static', filename='favicon.png') }}" alt="Patience Gift Logo">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('skills') }}">Skills</a></li>
+        <li><a href="{{ url_for('projects') }}">Projects</a></li>
+        <li><a href="{{ url_for('journey') }}">Journey</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+    </ul>
+
+    <a href="{{ url_for('contact') }}" class="nav-button">Let's Talk</a>
+</nav>
+</header>
+
+<main>
+
+<section class="journey section">
+
+<div class="section-heading">
+<p>MY PATH SO FAR</p>
+<h2>Education & Journey</h2>
+</div>
+
+<div class="journey-content">
+
+<!-- Education -->
+<div class="journey-card">
+<h3>B.Sc. Computer Science</h3>
+
+<p>
+Studying Computer Science at Adeyemi Federal
+University of Education (AFUED), Ondo State, Nigeria.
+</p>
+
+<span>Academic Journey</span>
+</div>
+
+<!-- Software Development -->
+<div class="journey-card">
+<h3>Software Development</h3>
+
+<p>
+Building my foundation in programming, web development,
+software design, and problem-solving through coursework,
+practice, and personal projects.
+</p>
+
+<span>Continuous Learning</span>
+</div>
+
+<!-- Cybersecurity -->
+<div class="journey-card">
+<h3>Cybersecurity</h3>
+
+<p>
+Exploring cybersecurity, digital protection,
+system security, and the techniques used to
+protect technology and information.
+</p>
+
+<span>Career Goal</span>
+</div>
+
+<!-- Future Goals -->
+<div class="journey-card">
+<h3>Future Goals</h3>
+
+<p>
+Becoming a Software Engineer and Cybersecurity
+Professional capable of developing useful applications
+and protecting digital systems.
+</p>
+
+<span>My Ambition</span>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+<p>© 2026 Patience Gift. All rights reserved.</p>
+<p>Built with passion and a little bit of code.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

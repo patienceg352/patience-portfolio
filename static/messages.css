@@ -1,0 +1,368 @@
+
+/* MESSAGES DASHBOARD */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: #ffffff;
+    padding: 40px 20px;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* PAGE HEADING */
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* TABLE CONTAINER */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #10243d;
+    border-radius: 10px;
+    border: 1px solid #263d59;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+/* TABLE CELLS */
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #263d59;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* TABLE HEADINGS */
+th {
+    background: #123b64;
+    color: #38bdf8;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* TABLE CONTENT */
+td {
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+/* HOVER EFFECT */
+tbody tr:hover {
+    background: #193451;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    th, td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* ACTION COLUMN FIX */
+
+td:last-child {
+    min-width: 140px;
+    white-space: nowrap;
+}
+
+td:last-child form {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+td:last-child button {
+    padding: 8px 12px;
+    white-space: nowrap;
+}
+
+
+/* ACTION BUTTONS */
+td:last-child a {
+    display: inline-block;
+    background: #0ea5e9;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+td:last-child a:hover {
+    background: #0284c7;
+}
+
+td:last-child button {
+    background: #b91c1c;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+td:last-child button:hover {
+    background: #991b1b;
+}
+
+/* LOGOUT BUTTON */
+form button {
+    transition: background 0.3s ease;
+}
+
+body > form button {
+    background: #123b64;
+    color: #ffffff;
+    border: 1px solid #38bdf8;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+body > form button:hover {
+    background: #0ea5e9;
+}
+
+/* LOGIN AND EDIT PAGE STYLING */
+
+.edit-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #10243d;
+    border: 1px solid #263d59;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: #071426;
+    color: #ffffff;
+    border: 1px solid #34516f;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 5px rgba(56, 189, 248, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* FORM BUTTONS */
+
+.edit-container button {
+    width: 100%;
+    padding: 12px;
+    background: #0ea5e9;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.edit-container button:hover {
+    background: #0284c7;
+}
+
+/* BACK TO MESSAGES LINK */
+
+.edit-container > a {
+    display: block;
+    margin-top: 20px;
+    color: #38bdf8;
+    text-align: center;
+    text-decoration: none;
+}
+
+.edit-container > a:hover {
+    color: #ffffff;
+}
+
+/* RESPONSIVE FORM DESIGN */
+
+
+/* MOBILE NAVIGATION AND FOOTER */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .admin-nav {
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .home-link,
+    .admin-nav .logout-button {
+        padding: 9px 15px;
+    }
+
+    .footer {
+        margin-top: auto;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+}
+
+
+
+/* ADMIN NAVIGATION */
+
+.admin-nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.admin-nav form {
+    margin: 0;
+}
+
+.home-link {
+    display: inline-block;
+    background: #123b64;
+    color: #ffffff;
+    border: 1px solid #38bdf8;
+    padding: 9px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.home-link:hover {
+    background: #0ea5e9;
+}
+
+.admin-nav .logout-button {
+    background: #991b1b;
+    color: #ffffff;
+    border: 1px solid #ef4444;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.admin-nav .logout-button:hover {
+    background: #b91c1c;
+}
+
+/* ADMIN FOOTER */
+
+.footer {
+    text-align: center;
+    margin-top: auto;
+    padding: 25px 15px;
+    border-top: 1px solid #263d59;
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* FINAL MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .admin-nav {
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .home-link,
+    .admin-nav .logout-button {
+        padding: 9px 15px;
+    }
+
+    .footer {
+        margin-top: auto;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+}

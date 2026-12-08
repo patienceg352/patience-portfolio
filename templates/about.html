@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn more about Patience Gift, a Computer Science student and aspiring technology professional.">
+<title>About Me | Patience Gift</title>
+<link rel="icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/png">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="header">
+<nav class="navbar">
+    
+<a href="{{ url_for('home') }}" class="logo">
+    <img src="{{ url_for('static', filename='favicon.png') }}" alt="Patience Gift Logo">
+</a>
+
+<button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+    ☰
+</button>
+
+<ul class="nav-links">
+    <li><a href="{{ url_for('home') }}">Home</a></li>
+    <li><a href="{{ url_for('about') }}">About</a></li>
+    <li><a href="{{ url_for('skills') }}">Skills</a></li>
+    <li><a href="{{ url_for('projects') }}">Projects</a></li>
+    <li><a href="{{ url_for('journey') }}">Journey</a></li>
+    <li><a href="{{ url_for('contact') }}">Contact</a></li>
+</ul>
+
+<a href="{{ url_for('contact') }}" class="nav-button">Let's Talk</a>
+</nav>
+</header>
+
+<main>
+
+<section class="about section">
+<div class="section-heading">
+<p>GET TO KNOW ME</p>
+<h2>About Me</h2>
+</div>
+
+<div class="about-content">
+<div class="about-text">
+
+<h3>Learning today. Building for tomorrow.</h3>
+
+<p>
+My name is Patience Gift, and I'm a Computer Science
+student with a strong interest in technology and
+solving real-world problems.
+</p>
+
+<p>
+I'm interested in software development, web development,
+Python programming, and cybersecurity. I enjoy learning
+how systems work, exploring new technologies, and
+developing practical solutions through programming.
+</p>
+
+<p>
+As I continue my academic journey, I'm working on
+improving my technical knowledge, strengthening my
+problem-solving ability, and gaining hands-on experience
+through personal projects and continuous learning.
+</p>
+
+<p>
+My long-term goal is to become a skilled Software
+Engineer and Cybersecurity Professional who builds
+reliable, secure, and meaningful technology solutions.
+</p>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 Patience Gift. All rights reserved.</p>
+<p>Built with passion and a little bit of code.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

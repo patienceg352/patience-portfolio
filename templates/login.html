@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Patience Gift</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='messages.css') }}">
+</head>
+<body>
+
+    <!-- ADMIN NAVIGATION -->
+    <div class="admin-nav">
+
+        <a href="{{ url_for('home') }}" class="home-link">
+            Home
+        </a>
+
+    </div>
+
+    <!-- PAGE HEADING -->
+    <h1>Admin Login</h1>
+
+    <!-- LOGIN FORM CONTAINER -->
+    <div class="edit-container">
+
+        <form method="POST" action="{{ url_for('login') }}" autocomplete="off">
+
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter admin username"
+                    autocomplete="off"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter admin password"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Patience Gift. All rights reserved.</p>
+        <p>Built with passion and a little bit of code.</p>
+    </footer>
+
+</body>
+</html>
